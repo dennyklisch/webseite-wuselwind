@@ -11,3 +11,5 @@
 | 6 Go-live | Freigabe, Merge, Produktion/Domain, Mail/SSL/Redirects/Indexierung prüfen, erst danach WP/SeedProd kündigen. |
 
 P0: sichere Freigaben und funktionierende Nutzerpfade. P1: finale Gestaltung, vollständige Inhalte und Qualität. P2: Analytics bzw. separates CMS nur bei konkretem späterem Bedarf.
+
+**Offen (P0 / Release-Gate):** Build-Abhängigkeits-Audit meldet fünf aggregierte Befunde, davon zwei high. Siehe Technische Architektur; keine Veröffentlichung oder Unterdrückung des CI-Checks, bevor ein kompatibler Fix und erneuter Audit geprüft sind.
