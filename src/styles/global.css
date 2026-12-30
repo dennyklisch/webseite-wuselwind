@@ -233,3 +233,6 @@ html:not(.js) .menu-toggle{display:none}
 @media(max-width:900px){html:not(.js) .nav-panel{display:flex}}
 .detail-copy{max-width:760px}.detail-copy p{margin-block:14px}
 @media(max-width:360px){.brand,.brand img{width:110px;flex-basis:110px}.mobile-actions{gap:4px}.mobile-actions .btn{padding-inline:7px}.container{width:calc(100% - 28px)}}
+
+/* Das Gruppenfoto in der Fördereransicht behält sein Hochformat: keine Köpfe oder Personen abschneiden. */
+.split-photo-portrait{width:min(100%,400px);height:auto;max-height:none;object-fit:contain;justify-self:center}

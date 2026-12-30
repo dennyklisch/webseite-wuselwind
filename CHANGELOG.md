@@ -14,3 +14,6 @@
 - Originale freigegebene Vereinsbilder lokal optimiert, responsive Design-CSS und Funktionalität für Navigation, FAQ, Spendentabs und Kopieren der IBAN übernommen.
 - Redaktionell freigegebene Projektdaten 2026 und Ausblick 2027; Projektbeträge aus der Content Collection berechnet. Vorstandsangaben, Vereinsbankverbindung und Fotos durch Vorsitzenden am 30.12.2026 für die öffentliche Railway-Vorschau ausdrücklich bestätigt.
 - Keine internen Kontostände oder vertraulichen JHV-Dokumente im Repo. Rechtstexte sind weiterhin Entwurf/Verweis auf bestehende Website; endgültige Go-live-Freigabe bleibt separat. Bestehende alte PDF-URL wird bis zur Migration verlinkt.
+
+## 0.2.1 – Bildausschnitt Förderer (2026-12-30)
+- Gruppenfoto auf der Unternehmensseite im vollständigen Original-Hochformat anzeigen, ohne den festen Querformat-Zuschnitt; responsive Breite bis 400 px.
