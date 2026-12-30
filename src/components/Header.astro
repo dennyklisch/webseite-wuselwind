@@ -1,0 +1,12 @@
+---
+import { navigation } from '../data/navigation';
+const current = Astro.url.pathname;
+---
+<header class="header"><div class="container head-inner">
+  <a href="/" class="brand"><img src="/assets/logo.png" alt="Wuselwind Förderverein – Startseite" width="1786" height="878"></a>
+  <div class="mobile-actions"><a class="btn btn-primary" href="/spenden/">Spenden</a><button type="button" class="menu-toggle" aria-label="Menü öffnen oder schließen" aria-controls="primary-navigation" aria-expanded="false"><span class="menu-bars" aria-hidden="true"></span></button></div>
+  <nav id="primary-navigation" class="nav-panel" aria-label="Hauptnavigation">
+    {navigation.map(({ href, label }) => <a href={href} aria-current={current === href || current.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+    <a class="btn btn-primary" href="/spenden/" aria-current={current === '/spenden/' ? 'page' : undefined}>Jetzt spenden</a>
+  </nav>
+</div></header>

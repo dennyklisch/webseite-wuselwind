@@ -1,0 +1,3 @@
+# Entwicklungsstand: Indexierung bis zur Freigabe verhindern.
+User-agent: *
+Disallow: /

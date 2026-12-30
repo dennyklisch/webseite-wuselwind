@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getImpact2026, formatEuro } from '../../data/impact';
+const { totalCents } = await getImpact2026();
+import { fundraising } from '../../data/fundraising';
+---
+<BaseLayout title="Mitglied werden" description="Ab 20 Euro pro Jahr Mitglied werden und die Kita dauerhaft unterstützen.">
+<section class="page-top"><div class="container"><h1>Ab {fundraising.membershipFeeEUR} Euro im Jahr Mitglied werden.</h1><p>Mit deiner Mitgliedschaft unterstützt du Projekte für die Kinder unserer Kita dauerhaft. Du kannst aktiv mitgestalten oder einfach mit deinem Beitrag helfen.</p></div>
+</section>
+<section class="section"><div class="container content-grid"><div class="panel"><h2>So wirst du Mitglied.</h2><div class="steps"><div class="step"><span class="step-num" aria-hidden="true">1</span><div><strong>Beitrittsantrag herunterladen</strong><p>Das PDF enthält die Beitrittserklärung und das SEPA-Lastschriftmandat.</p></div>
+</div>
+<div class="step"><span class="step-num" aria-hidden="true">2</span><div><strong>Ausfüllen und unterschreiben</strong><p>Wähle deinen Jahresbeitrag. Der Mindestbeitrag liegt bei {fundraising.membershipFeeEUR} Euro.</p></div>
+</div>
+<div class="step"><span class="step-num" aria-hidden="true">3</span><div><strong>An den Förderverein senden</strong><p>Nutze die Rückgabeadresse im veröffentlichten Antrag. Bei Fragen stehen wir dir zur Verfügung.</p></div>
+</div>
+</div>
+<a class="btn btn-primary" href={fundraising.applicationUrl} target="_blank" rel="noopener">Beitrittsantrag herunterladen (PDF)</a><p class="meta" data-spacing="small">Öffnet das bestehende PDF auf der aktuellen Website.</p><p class="note-box">Du möchtest lieber ohne Mitgliedschaft helfen? <a href="/spenden/">Spende einmalig oder regelmäßig.</a></p></div>
+<aside><div class="panel tint"><p class="meta">Mindestbeitrag</p><div class="big-price">{fundraising.membershipFeeEUR} € <span>/ Jahr</span></div>
+<p>Das sind ca. {(fundraising.membershipFeeEUR/12).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})} Euro pro Monat. Ein freiwillig höherer Beitrag ist möglich.</p><p>Der Mitgliedsbeitrag wird einmal jährlich per Lastschrift eingezogen.</p></div>
+<div class="panel"><h3>Deine Mitgliedschaft</h3><ul><li>Du hilfst, zusätzliche Projekte für die Kita zu finanzieren.</li><li>Du kannst eigene Ideen einbringen.</li><li>Du wirst Teil einer Gemeinschaft, die sich für die Kinder engagiert.</li></ul><p>2026 hat Wuselwind drei Kita-Vorhaben mit insgesamt <span class="amount-inline">{formatEuro(totalCents)}</span> unterstützt. <a href="/projekte/">Hier findest du den Jahresrückblick.</a></p></div>
+</aside>
+</div>
+</section>
+<section class="strip"><div class="container"><div><h2>Noch Fragen zum Beitritt?</h2><p>Schreib uns. Wir helfen dir gerne weiter.</p></div>
+<a class="btn btn-yellow" href="/kontakt/" >Kontakt aufnehmen</a></div>
+</section>
+</BaseLayout>

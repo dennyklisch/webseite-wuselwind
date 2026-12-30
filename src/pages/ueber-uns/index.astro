@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { association } from '../../data/association';
+---
+<BaseLayout title="Über uns" description="Verein, Zweck, Vorstand und Kontakt.">
+<section class="page-top"><div class="container"><h1>Wer hinter Wuselwind steht.</h1><p>Wir sind der Förderverein der Kita der evangelischen Auferstehungsgemeinde in Wiesbaden-Schierstein.</p></div>
+</section>
+<section class="section"><div class="container split"><div><h2>Gemeinsam mit dem Kita-Team.</h2><p>Wir haben uns als Eltern zusammengeschlossen, um den Alltag der Kinder zu bereichern. Unser Ziel ist es, zusätzliche Projekte, Anschaffungen und besondere Erlebnisse zu ermöglichen.</p><p>Wuselwind ist ein eingetragener Verein. Uns ist wichtig, nachvollziehbar zu machen, welche Vorhaben mit eurer Unterstützung realisiert werden.</p><div class="actions"><a class="btn btn-secondary" href="/projekte/" >Unsere Projekte entdecken</a></div>
+</div>
+<img src="/assets/kita.jpg" alt="Eingang der Kita in Wiesbaden-Schierstein" class="split-photo" width="465" height="279"></div>
+</section>
+<section class="section section-sage"><div class="container"><div class="section-head"><div><h2>Der Vorstand.</h2><p>Der Vorstand wurde auf der Jahreshauptversammlung am {association.boardElectionDate} im Amt bestätigt. Bei Fragen zum Verein und zu Fördermöglichkeiten stehen wir dir gerne zur Verfügung.</p></div>
+</div>
+<div class="content-grid"><div class="panel">{association.board.map(person => <div class="contact-person"><strong>{person.name}</strong>{person.role}</div>)}<p data-spacing="medium"><a class="email" href={`mailto:${association.contact}`}>{association.contact}</a></p><a class="btn btn-secondary" href="/kontakt/" >Kontakt zum Vorstand</a></div>
+<div class="panel"><h3>Vereinsinformationen</h3><p>Wuselwind – Förderverein der Kita der ev. Auferstehungsgemeinde e. V.</p><p>Amtsgericht Wiesbaden<br>Vereinsregister {association.register}</p><p>Als gemeinnützig anerkannt; wir stellen Spendenbescheinigungen aus.</p><a class="text-link" href="/impressum/">Impressum</a></div>
+</div>
+</div>
+</section>
+<section class="section section-lite"><div class="container split"><div><h2>Wuselwind 2027: mehr Austausch.</h2><p>Wir möchten Eltern und Mitglieder noch besser über unsere Arbeit informieren und den Förderverein in der Kita und in der Gemeinde sichtbarer machen. Auch ein gemeinsames Treffen zum Kennenlernen und Austauschen ist angedacht.</p><p>Du hast Lust, Ideen einzubringen oder an einer Aktion mitzuwirken? Wir freuen uns über dein Engagement.</p><div class="actions"><a class="btn btn-secondary" href="/kontakt/" >Mitgestalten</a></div>
+</div>
+<div class="panel tint"><h3>Was wir im Blick haben</h3><ul><li>Regelmäßiger über geförderte Projekte informieren</li><li>Neue Eltern für die Mitgliedschaft begeistern</li><li>Mehr Gelegenheiten zum persönlichen Austausch schaffen</li></ul></div>
+</div>
+</section>
+<section class="strip"><div class="container"><div><h2>Mach mit bei Wuselwind.</h2><p>Unterstütze unsere Arbeit mit einer Spende oder als Mitglied.</p></div>
+<a class="btn btn-yellow" href="/mitglied-werden/" >Mitglied werden</a></div>
+</section>
+</BaseLayout>

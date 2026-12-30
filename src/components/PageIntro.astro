@@ -1,0 +1,10 @@
+---
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+---
+<section class="bg-paper section">
+  <div class="shell max-w-3xl">
+    <h1>{title}</h1>
+    <p class="mt-5 max-w-2xl text-lg">{description}</p>
+  </div>
+</section>
