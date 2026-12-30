@@ -11,6 +11,7 @@ ChatGPT/Codex bearbeitet Code und redaktionelle Inhalte → GitHub versioniert a
 - `npm ci`
 - `npm run dev` für die lokale Vorschau.
 - `npm run qa` für Typprüfung, statischen Build und Strukturtests.
+- Für UI-Änderungen einmal `npx playwright install chromium` ausführen; nach `npm run qa` mit `npm run qa:responsive` alle 15 Seiten auf 15 Viewportbreiten (320–1440 px), Überlauf, Bildzuschnitte, JavaScript-Fehler und zentrale Interaktionen prüfen. Screenshots und Messwerte liegen lokal unter `test-results/responsive/` (nicht versioniert).
 - `npm run preview` für den gebauten Stand in `dist/`.
 
 ## Orientierung

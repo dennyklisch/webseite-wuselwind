@@ -17,3 +17,9 @@
 
 ## 0.2.1 – Bildausschnitt Förderer (2026-12-30)
 - Gruppenfoto auf der Unternehmensseite im vollständigen Original-Hochformat anzeigen, ohne den festen Querformat-Zuschnitt; responsive Breite bis 400 px.
+
+## 0.2.2 – Responsive Darstellungsprüfung (2026-12-30)
+- Vereinsfotos auf Startseite, Über-uns-Seite, Unternehmensseite und Projektseiten ohne künstlichen Zuschnitt oder verzerrtes Seitenverhältnis. Bildunterschrift im normalen Dokumentfluss.
+- Schmale Tablets: Karten und Spalten rechtzeitig untereinander; robuste Mindestbreiten für Raster, Buttons und Texte. Einheitliche Währungsdarstellung, besserer IBAN-Zeilenumbruch, gleichmäßige Kontaktkarten, korrektes & im Seitentitel.
+- Auch ohne JavaScript bleiben Navigation, Spendeninformationen und IBAN zugänglich.
+- Wiederholbarer Chromium-Browsertest über 15 Seiten × 15 Breiten (320–1440 px), Bildintegrität, Überlauf, Konsole, mobile Navigation, Spendentabs, Kopierfunktion, FAQ und No-JS. Playwright ist reine Entwicklungsabhängigkeit. Native Geräte-/Safari-/Firefox- und vollständige Accessibility-/Performance-Abnahme bleiben offen.

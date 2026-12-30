@@ -15,3 +15,5 @@ P0: sichere Freigaben und funktionierende Nutzerpfade. P1: finale Gestaltung, vo
 **Offen (P0 / Release-Gate):** Build-Abhängigkeits-Audit meldet fünf aggregierte Befunde, davon zwei high. Siehe Technische Architektur; keine Veröffentlichung oder Unterdrückung des CI-Checks, bevor ein kompatibler Fix und erneuter Audit geprüft sind.
 
 **Update 30.12.2026:** Phase 2 und die redaktionell freigegebenen Teile von Phase 3 sind mit dem vollständigen vorhandenen Designentwurf umgesetzt. Das Railway-Website-Projekt ist vom Betreiber bereits mit `feature/technical-foundation` verbunden. Die Vorschau veröffentlicht nur ausdrücklich freigegebene Inhalte. Weiter offen: finale Rechtstexte, Migration des Mitgliedsantrags, Sicherheits-Audit der Build-Kette, abschließende Abnahme, Hosting-/Datenschutzprüfung und Domainumstellung.
+
+**Aktueller QA-Stand:** Automatisierte Chromium-Responsive-Prüfung aller 15 Routen bei 15 Viewportbreiten (320–1440 px) sowie zentrale Interaktionen und No-JS ergänzt; echte Geräte, Safari/Firefox, Screenreader und Lighthouse bleiben separate Release-Gates.

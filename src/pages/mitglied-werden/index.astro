@@ -17,7 +17,7 @@ import { fundraising } from '../../data/fundraising';
 <a class="btn btn-primary" href={fundraising.applicationUrl} target="_blank" rel="noopener">Beitrittsantrag herunterladen (PDF)</a><p class="meta" data-spacing="small">Öffnet das bestehende PDF auf der aktuellen Website.</p><p class="note-box">Du möchtest lieber ohne Mitgliedschaft helfen? <a href="/spenden/">Spende einmalig oder regelmäßig.</a></p></div>
 <aside><div class="panel tint"><p class="meta">Mindestbeitrag</p><div class="big-price">{fundraising.membershipFeeEUR} € <span>/ Jahr</span></div>
 <p>Das sind ca. {(fundraising.membershipFeeEUR/12).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})} Euro pro Monat. Ein freiwillig höherer Beitrag ist möglich.</p><p>Der Mitgliedsbeitrag wird einmal jährlich per Lastschrift eingezogen.</p></div>
-<div class="panel"><h3>Deine Mitgliedschaft</h3><ul><li>Du hilfst, zusätzliche Projekte für die Kita zu finanzieren.</li><li>Du kannst eigene Ideen einbringen.</li><li>Du wirst Teil einer Gemeinschaft, die sich für die Kinder engagiert.</li></ul><p>2026 hat Wuselwind drei Kita-Vorhaben mit insgesamt {formatEuro(totalCents)} unterstützt. <a href="/projekte/">Hier findest du den Jahresrückblick.</a></p></div>
+<div class="panel"><h3>Deine Mitgliedschaft</h3><ul><li>Du hilfst, zusätzliche Projekte für die Kita zu finanzieren.</li><li>Du kannst eigene Ideen einbringen.</li><li>Du wirst Teil einer Gemeinschaft, die sich für die Kinder engagiert.</li></ul><p>2026 hat Wuselwind drei Kita-Vorhaben mit insgesamt <span class="amount-inline">{formatEuro(totalCents)}</span> unterstützt. <a href="/projekte/">Hier findest du den Jahresrückblick.</a></p></div>
 </aside>
 </div>
 </section>

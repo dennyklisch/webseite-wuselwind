@@ -33,7 +33,7 @@ Repository ist öffentlich: selbst Entwürfe, Branches und PRs können öffentli
 ## Ablauf und Freigaben
 1. Auftrag klären, Repo, Branch und letzte Commits prüfen, bestehende Dokumentation lesen.
 2. Von freigegebenem Ausgangspunkt in `feature/*`, `fix/*`, `content/*`, `refactor/*` oder `docs/*` arbeiten. Unfreigegebene Fundament-Änderungen gegebenenfalls auf dem aktiven Entwicklungsbranch weiterführen.
-3. Umsetzen, `npm ci` bei Abhängigkeitsänderungen, `npm run qa`, ggf. `npm audit --omit=dev --audit-level=high`. Bei UI-Änderungen Browserprüfung, mobile/Desktop, Konsole, Tastatur, Nutzerwege und Accessibility; bei externen Links deren Ziel prüfen.
+3. Umsetzen, `npm ci` bei Abhängigkeitsänderungen, `npm run qa`, ggf. `npm audit --omit=dev --audit-level=high`. Bei UI-Änderungen zusätzlich `npm run qa:responsive` nach dem Build (Chromium mittels `npx playwright install chromium` installieren) und manuelle Sichtprüfung, Tastatur, Nutzerwege und Accessibility; bei externen Links deren Ziel prüfen.
 4. Dokumentation und Changelog aktualisieren, aussagekräftiger Commit, PR mit Scope, Testergebnissen, offenen Punkten und gegebenenfalls geeigneter Vorschau. Vorschauen können öffentlich sein; Teile mit sensiblen Inhalten grundsätzlich nicht veröffentlichen.
 5. Explizite Freigabe vor Merge in main, Produktion, Domain/DNS, Bankverbindung/Zahlungslink, rechtlichen oder personenbezogenen Publikationen, kostenpflichtigen Diensten, Architekturänderung, produktiver Löschung oder Kündigung.
 6. Erst nach Freigabe mergen/deployen; Nutzerpfade, Redirects, HTTPS, Mail und Indexierbarkeit prüfen. Rollback per vorherigem bestätigtem Deployment oder Revert des Merges. WordPress nicht vor erfolgreicher Abnahme abschalten.
