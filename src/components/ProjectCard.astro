@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { project: CollectionEntry<'projects'> }
+const { project } = Astro.props;
+const { data, id } = project;
+const label = { umgesetzt: 'Umgesetzt', 'in-planung': 'In Planung', idee: 'Idee' }[data.status];
+---
+<article class="card flex flex-col gap-3">
+  <p class="meta">{data.period} · {label}</p>
+  <h3>{data.title}</h3>
+  <p>{data.description}</p>
+  <a class="font-semibold mt-auto" href={`/projekte/${id}/`}>Projekt ansehen: {data.title}</a>
+</article>

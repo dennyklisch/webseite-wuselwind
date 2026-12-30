@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import { association } from '../../data/association';
+---
+<BaseLayout title="Kontakt" description="Kontakt zum Wuselwind Förderverein in Wiesbaden-Schierstein.">
+  <PageIntro title="Kontakt zu Wuselwind." description="Wir freuen uns auf deine Fragen, Ideen und Förderanfragen." />
+  <section class="section"><div class="shell max-w-3xl"><h2>Schreib uns eine E-Mail.</h2><p class="mt-3 break-all"><a href={`mailto:${association.contact}`}>{association.contact}</a></p><a class="btn btn-primary mt-5" href={`mailto:${association.contact}`}>E-Mail schreiben</a></div></section>
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+const projects = (await getCollection('projects', ({ data }) => data.featured)).sort((a,b) => b.data.year - a.data.year || a.id.localeCompare(b.id));
+---
+<BaseLayout title="Mehr Möglichkeiten für die Kinder unserer Kita" description="Wuselwind unterstützt die Kita der evangelischen Auferstehungsgemeinde in Wiesbaden-Schierstein.">
+  <section class="section bg-paper">
+    <div class="shell grid gap-8 md:grid-cols-[1.15fr_.85fr] items-center">
+      <div>
+        <p class="meta mb-4">Für die Kita in Wiesbaden-Schierstein</p>
+        <h1>Mehr Möglichkeiten für die Kinder unserer Kita.</h1>
+        <p class="mt-5 text-lg max-w-xl">Mit Spenden und Mitgliedsbeiträgen ermöglichen wir besondere Anschaffungen und Erlebnisse in der Kita der evangelischen Auferstehungsgemeinde.</p>
+        <div class="flex flex-wrap gap-3 mt-6"><a class="btn btn-primary" href="/spenden/">Spenden</a><a class="btn btn-secondary" href="/mitglied-werden/">Mitglied werden</a></div>
+      </div>
+      <aside class="card bg-sage border-0">
+        <h2 class="text-2xl">Von Eltern. Für die Kinder.</h2>
+        <p class="mt-3">Gemeinsam mit dem Kita-Team unterstützen wir zusätzliche Projekte, wenn Mittel dafür gebraucht werden.</p>
+        <a href="/ueber-uns/" class="inline-flex min-h-11 items-center font-semibold mt-3">Über den Förderverein</a>
+      </aside>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <h2>Was wir ermöglicht haben.</h2>
+      <p class="mt-3">Einblicke in bereits umgesetzte Projekte der Kita.</p>
+      <div class="grid gap-4 md:grid-cols-2 mt-7">{projects.map(project => <ProjectCard project={project}/>)}</div>
+      <a class="inline-flex min-h-11 items-center font-semibold mt-5" href="/projekte/">Alle Projekte ansehen</a>
+    </div>
+  </section>
+  <section class="section bg-sage">
+    <div class="shell">
+      <h2>So kannst du helfen.</h2>
+      <div class="grid gap-4 md:grid-cols-3 mt-6">
+        <article class="card"><h3>Spenden</h3><p class="mt-2">Unterstütze Projekte mit einem Betrag deiner Wahl.</p><a class="btn btn-primary mt-4" href="/spenden/">Spendeninformationen</a></article>
+        <article class="card"><h3>Mitglied werden</h3><p class="mt-2">Hilf dauerhaft und bring eigene Ideen ein.</p><a class="btn btn-secondary mt-4" href="/mitglied-werden/">Mitgliedschaft</a></article>
+        <article class="card"><h3>Unternehmen &amp; Stiftungen</h3><p class="mt-2">Ermöglichen Sie gemeinsam mit uns weitere Projekte.</p><a class="btn btn-secondary mt-4" href="/unternehmen/">Fördermöglichkeiten</a></article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

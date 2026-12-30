@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import { association } from '../../data/association';
+---
+<BaseLayout title="Datenschutz (Entwurf)" description="Die Datenschutzhinweise werden für die neue Infrastruktur geprüft.">
+  <PageIntro title="Datenschutz" description="Die Datenschutzerklärung muss vor der Veröffentlichung an die eingesetzte Infrastruktur angepasst und freigegeben werden." />
+  <section class="section"><div class="shell"><a href={`${association.website}/datenschutz/`}>Datenschutz auf der bestehenden Vereinswebsite</a></div></section>
+</BaseLayout>

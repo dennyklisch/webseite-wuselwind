@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+const projects = (await getCollection('projects')).sort((a,b) => b.data.year - a.data.year || a.id.localeCompare(b.id));
+---
+<BaseLayout title="Unsere Projekte" description="Was Wuselwind für die Kita bereits möglich gemacht hat.">
+  <PageIntro title="Was wir gemeinsam ermöglichen." description="Konkrete Anschaffungen und Erlebnisse für die Kinder unserer Kita." />
+  <section class="section"><div class="shell"><h2>Rückblick 2025</h2><div class="grid gap-4 md:grid-cols-2 mt-6">{projects.map(project => <ProjectCard project={project}/>)}</div></div></section>
+</BaseLayout>

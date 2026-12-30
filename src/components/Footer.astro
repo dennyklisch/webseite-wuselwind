@@ -1,0 +1,10 @@
+---
+import { association } from '../data/association';
+---
+<footer class="bg-sage border-t border-line">
+  <div class="shell py-10 grid gap-6 md:grid-cols-[1.4fr_1fr]">
+    <div><p class="font-bold text-forest-900">{association.name}</p><p>{association.locality}</p><a href={`mailto:${association.contact}`} class="break-all">{association.contact}</a></div>
+    <nav aria-label="Weitere Informationen"><ul class="flex flex-wrap gap-x-5 gap-y-2"><li><a href="/kontakt/">Kontakt</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></nav>
+    <p class="meta md:col-span-2">Entwicklungsstand · Inhalte nicht für den produktiven Go-live freigegeben.</p>
+  </div>
+</footer>

@@ -1,5 +1,23 @@
-# Wuselwind Website 2.0
+# Wuselwind – Website 2.0
 
-Dieses Repository ist die zukünftige technische Grundlage des Webauftritts des Fördervereins Wuselwind.
+Technisches Fundament für den Förderverein in Wiesbaden-Schierstein. Dies ist ein **Entwicklungsstand**, keine freigegebene Website.
 
-Die Entwicklung erfolgt zunächst auf separaten Branches. Die bestehende Vereinswebsite bleibt produktiv unverändert. Kein Hosting-Deployment und keine Domainumstellung ohne ausdrückliche Freigabe.
+## Zielbetrieb
+
+ChatGPT/Codex bearbeitet Code und redaktionelle Inhalte → GitHub versioniert alles → Railway Websites baut und hostet die statische Website → bestehende Vereinsdomain. Kein WordPress, eigenes Backend, CMS oder Datenbank.
+
+## Lokal starten
+- Node 24.24.0 (siehe `.node-version`), npm 11.
+- `npm ci`
+- `npm run dev` für die lokale Vorschau.
+- `npm run qa` für Typprüfung, statischen Build und Strukturtests.
+- `npm run preview` für den gebauten Stand in `dist/`.
+
+## Orientierung
+
+- [AGENTS.md](AGENTS.md): verbindlicher Arbeitsablauf für ChatGPT/Codex.
+- [Architektur](docs/TECHNICAL_ARCHITECTURE.md), [Design](docs/DESIGN_SYSTEM.md), [Strategie](docs/WEBSITE_STRATEGY.md), [UX-Audit](docs/UX_AUDIT.md).
+- [Inhaltspflege](docs/CONTENT_GUIDELINES.md), [Backlog](docs/WEBSITE_BACKLOG.md).
+- [Deployment](docs/DEPLOYMENT_RULES.md), [Betrieb](docs/OPERATIONS_GUIDE.md), [Migration](docs/MIGRATION_GUIDE.md).
+
+Die bisherige ChatGPT-Designvorschau ist eine fachliche Referenz, kein produktives Deployment. Dieses Gerüst enthält ausschließlich unkritische, bereits öffentlich zugängliche Grundinformationen. Rechtsseiten, Spendenprozesse, aktuelle Inhalte und Gestaltung müssen vor dem Go-live vervollständigt und abgenommen werden.

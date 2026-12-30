@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import { association } from '../../data/association';
+---
+<BaseLayout title="Impressum (Entwurf)" description="Rechtliche Angaben zur bestehenden Vereinswebsite.">
+  <PageIntro title="Impressum" description="Entwicklungsstand: Die endgültigen rechtlichen Angaben werden vor dem Go-live geprüft und freigegeben." />
+  <section class="section"><div class="shell"><a href={`${association.website}/impressum/`}>Impressum auf der bestehenden Vereinswebsite</a></div></section>
+</BaseLayout>
