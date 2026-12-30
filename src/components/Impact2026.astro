@@ -1,0 +1,8 @@
+---
+import { getImpact2026, formatEuro } from '../data/impact';
+const { projects, totalCents } = await getImpact2026();
+---
+<div class="impact-summary"><div class="impact-total">{formatEuro(totalCents)}</div><div><strong>Förderung für drei Vorhaben im Jahr 2026</strong><p>Gemeinsam haben wir die Kita bei drei besonderen Anlässen unterstützt.</p></div></div>
+<div class="impact-grid">
+  {projects.map(({ data }) => <article class:list={['impact-card', data.theme]}><p class="meta">{data.period} · Unterstützt</p><h3>{data.title}</h3><div class="impact-amount">{formatEuro(data.amountCents ?? 0)}</div><span class="amount-label">Förderbetrag</span><p>{data.description}</p></article>)}
+</div>

@@ -2,19 +2,19 @@
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
+import { formatEuro } from '../../data/impact';
 export async function getStaticPaths() {
-  return (await getCollection('projects')).map(project => ({ params: { id: project.id }, props: { project } }));
+  return (await getCollection('projects', ({ data }) => data.releaseApproved)).map(project => ({ params: { id: project.id }, props: { project } }));
 }
 interface Props { project: CollectionEntry<'projects'> }
 const { project } = Astro.props;
 const { Content } = await render(project);
 ---
 <BaseLayout title={project.data.title} description={project.data.description}>
-  <PageIntro title={project.data.title} description={project.data.description} />
-  <section class="section"><article class="shell max-w-3xl">
-    <p class="meta mb-4">{project.data.period}</p>
+  <section class="page-top"><div class="container"><p class="meta">{project.data.period}</p><h1>{project.data.title}</h1><p>{project.data.description}</p></div></section>
+  <section class="section"><article class="container detail-copy">
+    {project.data.amountCents !== undefined && <div class="impact-summary"><div class="impact-total">{formatEuro(project.data.amountCents)}</div><div><strong>Förderbetrag</strong><p>{project.data.period}</p></div></div>}
     <Content />
-    <p class="mt-6"><a href="/projekte/">Zur Projektübersicht</a></p>
+    <div class="actions"><a class="btn btn-secondary" href="/projekte/">Zur Projektübersicht</a><a class="btn btn-primary" href="/spenden/">Jetzt spenden</a></div>
   </article></section>
 </BaseLayout>

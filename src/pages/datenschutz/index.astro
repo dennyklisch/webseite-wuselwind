@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
-import { association } from '../../data/association';
 ---
-<BaseLayout title="Datenschutz (Entwurf)" description="Die Datenschutzhinweise werden für die neue Infrastruktur geprüft.">
-  <PageIntro title="Datenschutz" description="Die Datenschutzerklärung muss vor der Veröffentlichung an die eingesetzte Infrastruktur angepasst und freigegeben werden." />
-  <section class="section"><div class="shell"><a href={`${association.website}/datenschutz/`}>Datenschutz auf der bestehenden Vereinswebsite</a></div></section>
+<BaseLayout title="Datenschutz" description="Die Datenschutzerklärung der bestehenden Website ist verlinkt. Für eine spätere Veröffentlichung muss sie an die tatsächlichen Dienste und Datenverarbeitung des neuen Webauftritts angepasst werden.">
+<section class="page-top"><div class="container"><h1>Datenschutz</h1><p>Die Datenschutzerklärung der bestehenden Website ist verlinkt. Für eine spätere Veröffentlichung muss sie an die tatsächlichen Dienste und Datenverarbeitung des neuen Webauftritts angepasst werden.</p></div>
+</section>
+<section class="section"><div class="container legal"><h2>Bestehende Vereinsangaben</h2><p>Diese öffentlich erreichbare Vorschau dient der gestalterischen Abnahme. Die rechtlichen Angaben werden vor einer Übernahme auf die neue Website aktualisiert und geprüft.</p><div class="actions"><a class="btn btn-secondary" href="https://wuselwind-foerderverein.de/datenschutz/" target="_blank" rel="noopener">Datenschutz auf aktueller Website ansehen</a></div>
+</div>
+</section>
 </BaseLayout>

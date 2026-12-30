@@ -1,0 +1,12 @@
+---
+import { roadmap2027 } from '../data/impact';
+interface Props { full?: boolean }
+const { full = false } = Astro.props;
+const maxVotes = Math.max(...roadmap2027.map(idea => idea.votes));
+---
+{full ? <div class="panel roadmap-panel"><h3>Ergebnisse der Elternumfrage</h3><div class="idea-list">
+  {roadmap2027.map(idea => <div class="idea-row"><div class="idea-label"><strong>{idea.title}</strong><span>{idea.votes} Stimmen</span></div><progress class="idea-track" aria-hidden="true" max={maxVotes} value={idea.votes}></progress></div>)}
+</div></div> : <div class="roadmap-priorities">
+  {roadmap2027.slice(0,3).map(idea => <div><strong>{idea.title}</strong><span>{idea.votes} Stimmen</span></div>)}
+  <p class="meta">Ergebnisse der Elternumfrage · Projektideen, keine bestätigten Angebote.</p>
+</div>}

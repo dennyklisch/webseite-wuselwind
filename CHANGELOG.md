@@ -8,3 +8,9 @@
 - Architektur, Inhaltsworkflow, Designbasis, Migrations- und Betriebsregeln dokumentiert.
 - Kein Deployment, keine Domainänderung, kein produktiver Merge; rechtliche Seiten und Spendenprozess bewusst nicht finalisiert. Design und Inhalte der bestehenden Vorschau noch nicht vollständig übertragen.
 - Lokale QA: 0 Fehler/Warnungen/Hinweise, 12 HTML-Ausgaben, fünf Testgruppen erfolgreich. Dependency-Audit: 2 high, 3 moderate Befunde in indirekter SVGO-Build-Kette; offener Release-Gate.
+
+## 0.2.0 – Designentwurf und JHV-Update (2026-12-30)
+- Vollständige Portierung der neun Seiten des vorhandenen aktualisierten Entwurfs in Astro-Komponenten; gemeinsame Navigation, Footer, FAQ, Rückblick und Ausblick.
+- Originale freigegebene Vereinsbilder lokal optimiert, responsive Design-CSS und Funktionalität für Navigation, FAQ, Spendentabs und Kopieren der IBAN übernommen.
+- Redaktionell freigegebene Projektdaten 2026 und Ausblick 2027; Projektbeträge aus der Content Collection berechnet. Vorstandsangaben, Vereinsbankverbindung und Fotos durch Vorsitzenden am 30.12.2026 für die öffentliche Railway-Vorschau ausdrücklich bestätigt.
+- Keine internen Kontostände oder vertraulichen JHV-Dokumente im Repo. Rechtstexte sind weiterhin Entwurf/Verweis auf bestehende Website; endgültige Go-live-Freigabe bleibt separat. Bestehende alte PDF-URL wird bis zur Migration verlinkt.

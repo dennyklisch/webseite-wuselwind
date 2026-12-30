@@ -1,6 +1,6 @@
 # Wuselwind – Website 2.0
 
-Technisches Fundament für den Förderverein in Wiesbaden-Schierstein. Dies ist ein **Entwicklungsstand**, keine freigegebene Website.
+Astro-Website für den Förderverein in Wiesbaden-Schierstein. Dies ist ein **Entwicklungsstand**, keine freigegebene Website.
 
 ## Zielbetrieb
 
@@ -20,4 +20,6 @@ ChatGPT/Codex bearbeitet Code und redaktionelle Inhalte → GitHub versioniert a
 - [Inhaltspflege](docs/CONTENT_GUIDELINES.md), [Backlog](docs/WEBSITE_BACKLOG.md).
 - [Deployment](docs/DEPLOYMENT_RULES.md), [Betrieb](docs/OPERATIONS_GUIDE.md), [Migration](docs/MIGRATION_GUIDE.md).
 
-Die bisherige ChatGPT-Designvorschau ist eine fachliche Referenz, kein produktives Deployment. Dieses Gerüst enthält ausschließlich unkritische, bereits öffentlich zugängliche Grundinformationen. Rechtsseiten, Spendenprozesse, aktuelle Inhalte und Gestaltung müssen vor dem Go-live vervollständigt und abgenommen werden.
+Der aktualisierte ChatGPT-Designentwurf ist in Astro portiert. Die freigegebenen Vereinsinformationen, Projektberichte, Umfrageergebnisse, Bilder und die bestätigte Bankverbindung sind enthalten. Rechtstexte, Mitgliedsantrag-Migration, offene Sicherheitsbefunde und finale Abnahme bleiben Go-live-Gates.
+
+Aktuelle Railway-Vorschau: https://wuselwind-webseite-production.up.railway.app/ — der verbundene Entwicklungsbranch ist `feature/technical-foundation`; die alte Vereinsdomain bleibt unverändert.

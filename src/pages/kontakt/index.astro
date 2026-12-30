@@ -1,9 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
 import { association } from '../../data/association';
 ---
-<BaseLayout title="Kontakt" description="Kontakt zum Wuselwind Förderverein in Wiesbaden-Schierstein.">
-  <PageIntro title="Kontakt zu Wuselwind." description="Wir freuen uns auf deine Fragen, Ideen und Förderanfragen." />
-  <section class="section"><div class="shell max-w-3xl"><h2>Schreib uns eine E-Mail.</h2><p class="mt-3 break-all"><a href={`mailto:${association.contact}`}>{association.contact}</a></p><a class="btn btn-primary mt-5" href={`mailto:${association.contact}`}>E-Mail schreiben</a></div></section>
+<BaseLayout title="Kontakt" description="Kontaktiere den Vorstand des Wuselwind Fördervereins.">
+<section class="page-top"><div class="container"><h1>Schön, dass du Kontakt aufnimmst.</h1><p>Ob Fragen zum Verein, eine Idee für ein Projekt oder Interesse an einer Förderung – wir freuen uns, von dir zu hören.</p></div>
+</section>
+<section class="section"><div class="container content-grid"><div class="panel tint"><h2>Schreib uns.</h2><p>Für allgemeine Fragen, Spendenbescheinigungen, Mitgliedschaft und Förderanfragen erreichst du uns unter:</p><p><strong><a class="email" href={`mailto:${association.contact}`}>{association.contact}</a></strong></p><a class="btn btn-primary" href={`mailto:${association.contact}`} >E-Mail schreiben</a></div>
+<div class="panel"><h3>Persönliche Ansprechpartner</h3>{association.board.map(person => <div class="contact-person"><strong>{person.name} · {person.role}</strong><a class="email" href={`mailto:${person.email}`}>{person.email}</a></div>)}</div>
+</div>
+</section>
 </BaseLayout>

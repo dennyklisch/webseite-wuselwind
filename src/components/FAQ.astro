@@ -1,0 +1,10 @@
+---
+import { association } from '../data/association';
+import { fundraising } from '../data/fundraising';
+---
+<div class="faq-list"><details><summary>Kann ich spenden, ohne Mitglied zu sein?</summary><p>Ja. Du kannst uns mit einem beliebigen Betrag einmalig oder regelmäßig unterstützen. <a href="/spenden/">Hier findest du den Spendenweg.</a></p></details>
+<details><summary>Was kostet eine Mitgliedschaft?</summary><p>Der Mindestbeitrag beträgt {fundraising.membershipFeeEUR} Euro pro Jahr. Wenn du möchtest, kannst du freiwillig mehr beitragen. <a href="/mitglied-werden/">Alle Informationen zum Beitritt.</a></p></details>
+<details><summary>Wie bekomme ich eine Spendenbescheinigung?</summary><p>Schreib uns eine E-Mail mit deinem Namen und deiner Anschrift. <a class="email" href={`mailto:${association.contact}?subject=Spendenbescheinigung`}>Spendenbescheinigung anfragen.</a></p></details>
+<details><summary>Kann ich auch regelmäßig spenden?</summary><p>Du kannst bei deiner Bank einen Dauerauftrag in beliebiger Höhe einrichten. Eine Mitgliedschaft ist dafür nicht nötig.</p></details>
+<details><summary>Wie kann mein Unternehmen helfen?</summary><p>Wir besprechen gerne, welche Projekte für eine Förderung infrage kommen. <a href="/unternehmen/">Informationen für Unternehmen und Stiftungen.</a></p></details>
+</div>

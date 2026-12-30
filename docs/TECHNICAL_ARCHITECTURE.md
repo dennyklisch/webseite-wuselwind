@@ -15,11 +15,11 @@ Astro 7.5.5, Tailwind 4.3.5 über Vite, TypeScript 6.0.3 und Node 24.24.0 sind k
 
 Quellen: [Railway Websites](https://docs.railway.com/websites), [Cloudflare Limits](https://developers.cloudflare.com/pages/platform/limits/), [Cloudflare Astro](https://developers.cloudflare.com/pages/framework-guides/deploy-an-astro-site/), [Cloudflare Custom Domains](https://developers.cloudflare.com/pages/configuration/custom-domains/).
 
-Kostenziel: Domain 10–20 EUR/Jahr (tatsächlichen Vertrag prüfen); E-Mail bleibt getrennt. Statischer Host ohne laufende Containerkosten angestrebt. Railway-Konto, konkrete Verfügbarkeit, AVV und Preview-Zugriff sind noch nicht verifiziert. Keine produktive Integration.
+Kostenziel: Domain 10–20 EUR/Jahr (tatsächlichen Vertrag prüfen); E-Mail bleibt getrennt. Statischer Host ohne laufende Containerkosten angestrebt. Der Betreiber hat die statische Railway-Vorschau eingerichtet. Kosten im konkreten Konto und AVV vor finalem Go-live bestätigen. Keine produktive Integration.
 
 ## Komponenten und Inhalte
 Layout rendert individuelle Meta-Tags; CSS-Tokens in global.css; Projekt-Collection mit Zod-Schema und statischen Detailpfaden. Keine Runtime-Abfragen. Wiederholte Daten liegen in src/data. Neue Collections erst bei Bedarf. Assets lokal.
-`npm run qa` prüft Astro/TS, statischen Build und Links/Metadaten/Preview-Regeln. CI ist reine Qualitätsprüfung, kein Deployment. Design- und Contentfinalisierung folgen gesondert.
+`npm run qa` prüft Astro/TS, statischen Build und Links/Metadaten/Preview-Regeln. CI ist reine Qualitätsprüfung, kein Deployment. Der vorhandene Designentwurf und genehmigte JHV-Inhalte sind portiert; endgültige Rechts-/Inhaltsabnahme bleibt offen.
 Preview: releaseApproved=false, noindex in HTML, robots.txt disallow und X-Robots-Tag. Kein Zugriffsschutz! Nicht sensible Inhalte nur. Für Produktion müssen die Schutzmechanismen nach Freigabe gemeinsam umgestellt und sitemap/canonical/OG ergänzt werden.
 
 ## Abhängigkeitsprüfung – offener Release-Gate

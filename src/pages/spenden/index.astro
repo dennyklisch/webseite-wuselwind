@@ -1,15 +1,26 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
+import FAQ from '../../components/FAQ.astro';
+import { getImpact2026, formatEuro } from '../../data/impact';
+const { totalCents } = await getImpact2026();
+import { fundraising } from '../../data/fundraising';
 import { association } from '../../data/association';
 ---
-<BaseLayout title="Spenden" description="Einmalige und regelmäßige Hilfe für zusätzliche Projekte der Kita.">
-  <PageIntro title="Für die Kinder unserer Kita spenden." description="Ob einmalig oder regelmäßig: jede Unterstützung hilft uns, zusätzliche Vorhaben zu ermöglichen." />
-  <section class="section"><div class="shell max-w-3xl">
-    <div class="card">
-      <h2>Spendeninformationen</h2>
-      <p class="mt-3">Die Bankverbindung wird in diesem Entwicklungsstand erst nach ausdrücklicher Vorstandsfreigabe übernommen. Bei Fragen zu einer Spende erreichst du uns schon jetzt per E-Mail.</p>
-      <a class="btn btn-primary mt-5" href={`mailto:${association.contact}?subject=Spendenanfrage`}>Spendeninformationen anfragen</a>
-    </div>
-  </div></section>
+<BaseLayout title="Jetzt spenden" description="Einmalige und regelmäßige Spenden einfach per Überweisung oder Dauerauftrag.">
+<section class="page-top"><div class="container"><h1>Für die Kinder unserer Kita spenden.</h1><p>Mit deiner Spende unterstützt du zusätzliche Anschaffungen und besondere Erlebnisse, die wir gemeinsam mit dem Kita-Team ermöglichen.</p></div>
+</section>
+<section class="section"><div class="container content-grid"><div class="panel"><h2>Deine Spende</h2><p>Wähle, wie du uns unterstützen möchtest. Es gibt keinen Mindestbetrag.</p><div class="tabs" role="tablist" aria-label="Spendenart"><button id="once-tab" type="button" role="tab" aria-selected="true" aria-controls="once-panel">Einmalig spenden</button><button id="regular-tab" type="button" role="tab" aria-selected="false" aria-controls="regular-panel" tabindex="-1">Regelmäßig spenden</button></div>
+<div id="once-panel" role="tabpanel" aria-labelledby="once-tab"><p>Überweise einen Betrag deiner Wahl über dein Online-Banking oder deine Bank auf unser Vereinskonto.</p></div>
+<div id="regular-panel" role="tabpanel" aria-labelledby="regular-tab" hidden><p>Richte bei deiner Bank einen Dauerauftrag ein. Du entscheidest selbst, welchen Betrag und welchen Rhythmus du wählst. Eine Mitgliedschaft ist dafür nicht nötig.</p></div>{fundraising.paymentsApproved ? <div class="bank"><p class="bank-label">Kontoinhaber</p><strong>{fundraising.accountHolder}</strong><p class="bank-label">IBAN</p><div id="iban" class="iban">{fundraising.iban}</div>
+<p class="bank-label">Verwendungszweck</p><strong>Spende</strong><button class="btn btn-primary" type="button" id="copy-iban">IBAN kopieren</button><div id="copy-status" class="status" role="status" aria-live="polite"></div>
+</div> : <p class="note-box">Die Bankverbindung erhältst du über <a href="/kontakt/">unseren Vorstand</a>.</p>}<p class="note-box">Die Überweisung erfolgt in deinem eigenen Banking. Diese Website nimmt keine Zahlung entgegen.</p></div>
+<aside><div class="panel tint"><h3>Deine Hilfe kommt an.</h3><div class="impact-amount aside-amount">{formatEuro(totalCents)}</div>
+<p>Im Jahr 2026 konnten wir damit das Frühlingsfest, Sommerfest mit Zirkus und St. Martinsfest unterstützen. 2027 möchten wir weitere Ideen für die Kinder umsetzen.</p><a class="text-link" href="/projekte/">Unsere Projekte entdecken</a></div>
+<div class="panel"><h3>Spendenbescheinigung</h3><p>Wenn du eine Spendenbescheinigung benötigst, sende uns eine E-Mail mit deinem vollständigen Namen und deiner Anschrift.</p><a class="btn btn-secondary" href={`mailto:${association.contact}?subject=Spendenbescheinigung`} >Bescheinigung anfragen</a></div>
+</aside>
+</div>
+</section>
+<section class="section section-lite"><div class="container faq-wrap"><div><h2>Fragen zur Spende?</h2><p>Wir helfen dir gerne persönlich weiter.</p><a class="text-link" href="/kontakt/">Kontakt</a></div>
+<FAQ /></div>
+</section>
 </BaseLayout>

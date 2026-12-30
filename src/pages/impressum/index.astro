@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
-import { association } from '../../data/association';
 ---
-<BaseLayout title="Impressum (Entwurf)" description="Rechtliche Angaben zur bestehenden Vereinswebsite.">
-  <PageIntro title="Impressum" description="Entwicklungsstand: Die endgültigen rechtlichen Angaben werden vor dem Go-live geprüft und freigegeben." />
-  <section class="section"><div class="shell"><a href={`${association.website}/impressum/`}>Impressum auf der bestehenden Vereinswebsite</a></div></section>
+<BaseLayout title="Impressum" description="Die vollständigen Vereins- und Registerangaben findest du derzeit auf der bestehenden Wuselwind-Website.">
+<section class="page-top"><div class="container"><h1>Impressum</h1><p>Die vollständigen Vereins- und Registerangaben findest du derzeit auf der bestehenden Wuselwind-Website.</p></div>
+</section>
+<section class="section"><div class="container legal"><h2>Bestehende Vereinsangaben</h2><p>Diese öffentlich erreichbare Vorschau dient der gestalterischen Abnahme. Die rechtlichen Angaben werden vor einer Übernahme auf die neue Website aktualisiert und geprüft.</p><div class="actions"><a class="btn btn-secondary" href="https://wuselwind-foerderverein.de/impressum/" target="_blank" rel="noopener">Impressum auf aktueller Website ansehen</a></div>
+</div>
+</section>
 </BaseLayout>

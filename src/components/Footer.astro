@@ -1,10 +1,12 @@
 ---
 import { association } from '../data/association';
 ---
-<footer class="bg-sage border-t border-line">
-  <div class="shell py-10 grid gap-6 md:grid-cols-[1.4fr_1fr]">
-    <div><p class="font-bold text-forest-900">{association.name}</p><p>{association.locality}</p><a href={`mailto:${association.contact}`} class="break-all">{association.contact}</a></div>
-    <nav aria-label="Weitere Informationen"><ul class="flex flex-wrap gap-x-5 gap-y-2"><li><a href="/kontakt/">Kontakt</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></nav>
-    <p class="meta md:col-span-2">Entwicklungsstand · Inhalte nicht für den produktiven Go-live freigegeben.</p>
-  </div>
+<footer class="footer"><div class="container"><div class="footer-grid"><div><a href="/" class="brand"><img src="/assets/logo.png" alt="Wuselwind – Startseite" width="1786" height="878"></a><p>Förderverein der Kita der evangelischen Auferstehungsgemeinde e. V.<br>Wiesbaden-Schierstein</p><p><a class="email" href={`mailto:${association.contact}`}>{association.contact}</a></p></div>
+<div><h3>Mitmachen</h3><nav aria-label="Unterstützen"><a href="/spenden/">Spenden</a><a href="/mitglied-werden/">Mitglied werden</a><a href="/unternehmen/">Unternehmen &amp; Stiftungen</a></nav>
+</div>
+<div><h3>Der Verein</h3><nav aria-label="Vereinsinformationen"><a href="/projekte/">Unsere Projekte</a><a href="/ueber-uns/">Über uns</a><a href="/kontakt/">Kontakt</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></nav>
+</div>
+</div>
+<div class="footer-bottom"><span>© Wuselwind Förderverein e. V.</span><span>Railway-Vorschau · keine Online-Zahlungsabwicklung</span></div>
+</div>
 </footer>

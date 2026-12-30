@@ -22,3 +22,6 @@ Alternativ Cloudflare Pages / Netlify: gleicher Build/Output; deren Regeln für 
 - [ ] Altbetrieb erst nach Stabilisierung und Freigabe beenden.
 
 Rollback: früheren freigegebenen Host-Release wiederherstellen oder Merge revertieren. Bei Domainproblemen Ausgangs-Web-DNS wiederherstellen, alten WP-Host solange behalten. Mail-DNS nicht anfassen. HSTS erst nach bestätigter HTTPS-/Domainkonfiguration.
+
+## Aktueller Vorschau-Betrieb
+Der Betreiber hat bereits einen statischen Railway-Website-Service eingerichtet. Aktuell verbunden: `feature/technical-foundation`; öffentliche technische Vorschau unter https://wuselwind-webseite-production.up.railway.app/. Kein Merge nach main oder Wechsel der Vereinsdomain. Vor produktivem Betrieb auf main wechseln, automatisierte CI-Freigabe aktivieren und Go-live-Gates abarbeiten.

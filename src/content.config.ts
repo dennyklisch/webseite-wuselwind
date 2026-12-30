@@ -13,7 +13,9 @@ const projects = defineCollection({
     featured: z.boolean().default(false),
     // Geldbeträge in Cent; erst nach Vorstandsgenehmigung setzen.
     amountCents: z.number().int().nonnegative().optional(),
-    source: z.url(),
+    source: z.string().min(1),
+    order: z.number().int().default(0),
+    theme: z.enum(['spring', 'circus', 'lantern']).optional(),
     releaseApproved: z.boolean().default(false),
   }),
 });

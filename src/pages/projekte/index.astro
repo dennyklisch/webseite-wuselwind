@@ -1,11 +1,30 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageIntro from '../../components/PageIntro.astro';
-import ProjectCard from '../../components/ProjectCard.astro';
-const projects = (await getCollection('projects')).sort((a,b) => b.data.year - a.data.year || a.id.localeCompare(b.id));
+import Impact2026 from '../../components/Impact2026.astro';
+import Roadmap2027 from '../../components/Roadmap2027.astro';
+import { totalVotes } from '../../data/impact';
 ---
-<BaseLayout title="Unsere Projekte" description="Was Wuselwind für die Kita bereits möglich gemacht hat.">
-  <PageIntro title="Was wir gemeinsam ermöglichen." description="Konkrete Anschaffungen und Erlebnisse für die Kinder unserer Kita." />
-  <section class="section"><div class="shell"><h2>Rückblick 2025</h2><div class="grid gap-4 md:grid-cols-2 mt-6">{projects.map(project => <ProjectCard project={project}/>)}</div></div></section>
+<BaseLayout title="Unsere Projekte" description="Bereits verwirklichte Anschaffungen und Erlebnisse für die Kinder der Kita.">
+<section class="page-top"><div class="container"><h1>Was deine Hilfe möglich macht.</h1><p>Durch Mitgliedsbeiträge, Spenden und gemeinsame Aktionen unterstützen wir Projekte, die den Kita-Alltag bereichern.</p></div>
+</section>
+<section class="section" id="rueckblick-2026"><div class="container"><div class="section-head"><div><h2>Unser Rückblick auf 2026.</h2><p>Das haben wir gemeinsam mit unseren Mitgliedern, Spendern und Unterstützenden für die Kita möglich gemacht.</p></div>
+</div>
+<Impact2026 /><p class="impact-note">Die für März geplante Filmnacht konnte wegen zu geringer Anmeldezahlen leider nicht stattfinden.</p></div>
+</section>
+<section class="section section-sage" id="ausblick-2027"><div class="container roadmap-teaser"><div><h2>Was wir 2027 angehen möchten.</h2><p>Die Elternumfrage hat gezeigt, welche zusätzlichen Angebote besonders auf Interesse stoßen. Gemeinsam mit dem Kita-Team prüfen wir die Möglichkeiten.</p><p><strong>{totalVotes} Stimmen</strong> wurden insgesamt für fünf Ideen abgegeben. Die Ergebnisse sind eine Orientierung für die weitere Planung – noch keine Zusagen für Angebote oder Finanzierung.</p><div class="actions"><a class="btn btn-secondary" href="/kontakt/" >Projektidee besprechen</a></div>
+</div>
+<Roadmap2027 full /></div>
+</section>
+<section class="section" id="rueckblick-2025"><div class="container"><div class="project-detail"><img class="detail-image" src="/assets/uebergabe.jpg" alt="Projektübergabe an die Kita mit gespendeten Spiel- und Lernmaterialien, Dezember 2025" width="1200" height="1600" loading="lazy"><div><p class="meta">Dezember 2025 · Umgesetzt</p><h2>Unsere ersten Sachspenden.</h2><p>Zum Jahresende 2025 konnten wir der Kita mehrere Anschaffungen übergeben. Dank unserer Mitglieder und Unterstützenden sind konkrete Wünsche Wirklichkeit geworden.</p><div class="project-list"><article class="project-row"><h3>Spieltankstelle für das Außengelände</h3><p>Ein neuer Anreiz für kreatives Spielen im Freien.</p></article>
+<article class="project-row"><h3>Puzzles und Playmobil-Werkstatt</h3><p>Spiel- und Lernmöglichkeiten für Feinmotorik, Konzentration und Rollenspiele.</p></article>
+<article class="project-row"><h3>Toniebox</h3><p>Musik und Geschichten für den Alltag der Kinder.</p></article>
+<article class="project-row"><h3>Buchlesung</h3><p>Auch eine erste Aktivität konnten wir für die Kinder finanzieren.</p></article>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="strip"><div class="container"><div><h2>Unterstütze das nächste Projekt.</h2><p>Jede Spende trägt dazu bei, weitere Ideen möglich zu machen.</p></div>
+<a class="btn btn-yellow" href="/spenden/" >Jetzt spenden</a></div>
+</section>
 </BaseLayout>
